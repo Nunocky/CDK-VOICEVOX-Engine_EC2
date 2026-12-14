@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# TypeScript build output (tsc emits next to sources)
+*.js
+!jest.config.js
+*.d.ts
+
+# CDK
+cdk.out/
+.cdk.staging/
+# Contains account ID / AMI lookup results
+cdk.context.json
+
+# Test coverage
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Env / secrets
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+*.swp
